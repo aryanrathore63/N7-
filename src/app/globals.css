@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Chivo+Mono:wght@400;500&family=Inter:wght@400;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg-dark: #001014;
+  --bg-dark-2: #001820;
+  --text-light: #e9f4f9;
+  --text-muted: rgba(233, 244, 249, 0.7);
+  --accent-blue: #00b4fd;
+  --accent-navy: #003ace;
+  --accent-deep: #081e69;
+  --accent-purple: #9280fd;
+  --gradient-btn: linear-gradient(141.82deg, #00b4fd 5.68%, #003ace 86.97%);
+  --card-blur: rgba(255, 255, 255, 0.1);
+  --gray-logo: #586e84;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  font-family: 'Archivo', sans-serif;
+  overflow-x: hidden;
+}
+
+.font-archivo { font-family: 'Archivo', sans-serif; }
+.font-chivo { font-family: 'Chivo Mono', monospace; }
+.font-inter { font-family: 'Inter', sans-serif; }
+
+.gradient-text {
+  background: var(--gradient-btn);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.btn-gradient {
+  background: var(--gradient-btn);
+  box-shadow: 0 10px 30px rgba(0, 180, 253, 0.2);
+  transition: opacity 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-gradient:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 36px rgba(0, 180, 253, 0.28);
+}
+
+.btn-outline {
+  border: 1px solid rgba(233, 244, 249, 0.45);
+  color: #ffffff;
+  transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+}
+.btn-outline:hover {
+  background: rgba(233, 244, 249, 0.08);
+  transform: translateY(-1px);
+  border-color: rgba(233, 244, 249, 0.7);
+}
+
+.hero-bg {
+  background:
+    linear-gradient(90deg, rgba(0, 180, 253, 0.04) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(0, 180, 253, 0.035) 1px, transparent 1px),
+    #001014;
+  background-size: 80px 80px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.045);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(233, 244, 249, 0.08);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #000d12; }
+::-webkit-scrollbar-thumb { background: #1738ad; border-radius: 3px; }
+
+.glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+
+.site-shell {
+  width: min(100% - 32px, 1120px);
+  margin-inline: auto;
+}
+
+.section-pad {
+  padding-block: clamp(56px, 8vw, 112px);
+}
+
+.eyebrow {
+  font-family: 'Chivo Mono', monospace;
+  font-size: 11px;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.n7-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0 18px;
+  border-radius: 4px;
+  font-family: 'Chivo Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.big-watermark {
+  -webkit-text-stroke: 1px rgba(0, 180, 253, 0.2);
+  color: transparent;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.line-art {
+  background-image:
+    linear-gradient(rgba(0, 180, 253, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 180, 253, 0.12) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(circle at center, #000 0 38%, transparent 68%);
+}
